@@ -1,0 +1,14 @@
+[
+  {
+    "query": "best sushi in los angeles",
+    "expected_keywords": ["sushi", "rating"]
+  },
+  {
+    "query": "coffee near seattle",
+    "expected_keywords": ["coffee"]
+  },
+  {
+    "query": "pizza in chicago",
+    "expected_keywords": ["pizza"]
+  }
+]

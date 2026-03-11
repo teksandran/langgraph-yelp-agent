@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+
+# pytest cache
+.pytest_cache/
+
+# npm cache
+npm-debug.log*
+
+# build folders
+dist/
+build/
+.env
+.env.*
+venv/
+node_modules/
+__pycache__/

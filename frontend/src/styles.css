@@ -1,0 +1,228 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+  background: linear-gradient(135deg, #f1f5f9, #e2e8f0);
+  color: #1f2937;
+}
+
+/* Page Layout */
+
+.page {
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 900px;
+  background: white;
+  border-radius: 14px;
+  padding: 28px;
+  box-shadow:
+    0 10px 25px rgba(0,0,0,0.06),
+    0 3px 10px rgba(0,0,0,0.04);
+}
+
+/* Header */
+
+h1 {
+  margin-top: 0;
+  font-weight: 600;
+}
+
+.subtitle {
+  color: #6b7280;
+  margin-top: 6px;
+  margin-bottom: 20px;
+}
+
+/* Input Bar */
+
+.search-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.search-form input {
+  flex: 1;
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-size: 15px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.search-form input:focus {
+  border-color: #2563eb;
+}
+
+.search-form button {
+  padding: 14px 22px;
+  border-radius: 10px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.search-form button:hover {
+  background: #1d4ed8;
+}
+
+/* Chat Window */
+
+.chat-window {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Message container */
+
+.message {
+  display: flex;
+}
+
+.message.user {
+  justify-content: flex-end;
+}
+
+.message.assistant {
+  justify-content: flex-start;
+}
+
+/* Message bubble */
+
+.bubble {
+  max-width: 680px;
+  padding: 16px 18px;
+  border-radius: 14px;
+  line-height: 1.6;
+  background: #f9fafb;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.message.user .bubble {
+  background: #2563eb;
+  color: white;
+}
+
+.role {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  margin-bottom: 6px;
+  opacity: .7;
+}
+
+.text {
+  white-space: pre-wrap;
+}
+
+/* Business results */
+
+.business-list {
+  margin-top: 16px;
+  display: grid;
+  gap: 12px;
+}
+
+/* Business card */
+
+.business-card {
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  background: white;
+  transition: transform .15s, box-shadow .15s;
+}
+
+.business-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+}
+
+.biz-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+}
+
+.biz-meta {
+  font-size: 13px;
+  margin-top: 4px;
+  color: #6b7280;
+}
+
+.biz-categories {
+  margin-top: 6px;
+  font-size: 14px;
+}
+
+.biz-address {
+  margin-top: 6px;
+  font-size: 13px;
+}
+
+.business-card a {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 13px;
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.business-card a:hover {
+  text-decoration: underline;
+}
+
+/* Scroll if many messages */
+
+.chat-window {
+  max-height: 520px;
+  overflow-y: auto;
+  padding-right: 6px;
+}
+
+/* Scrollbar */
+
+.chat-window::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chat-window::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 6px;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+
+  .container {
+    padding: 20px;
+  }
+
+  .bubble {
+    max-width: 100%;
+  }
+
+  .search-form {
+    flex-direction: column;
+  }
+
+  .search-form button {
+    width: 100%;
+  }
+
+}
