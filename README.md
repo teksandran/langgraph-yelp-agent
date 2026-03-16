@@ -1,19 +1,4 @@
-Below is a **GitHub-portfolio quality README upgrade** you can copy directly into `README.md`.
-It adds:
 
-* architecture diagrams
-* LangGraph workflow visualization
-* LangSmith trace explanation
-* evaluation pipeline
-* observability metrics
-* screenshots placeholders
-* production system discussion
-
-This format is commonly used in **senior AI engineer / architect portfolios**.
-
----
-
-```markdown
 # LangGraph Yelp Agent
 ### Agentic AI System with LangSmith Observability
 
@@ -438,29 +423,7 @@ These patterns are commonly used in **production AI platforms**.
 ---
 
 
-
-=============
-
-Below is a **GitHub-portfolio quality README upgrade** you can copy directly into `README.md`.
-It adds:
-
-* architecture diagrams
-* LangGraph workflow visualization
-* LangSmith trace explanation
-* evaluation pipeline
-* observability metrics
-* screenshots placeholders
-* production system discussion
-
-This format is commonly used in **senior AI engineer / architect portfolios**.
-
----
-
-```markdown
-# LangGraph Yelp Agent
-### Agentic AI System with LangSmith Observability
-
-An **AI-powered local discovery chatbot** that uses LangGraph to orchestrate tools and LLM reasoning while tracking system behavior with LangSmith observability.
+observability.
 
 This project demonstrates how to build a **production-style agentic AI system** including:
 
@@ -877,16 +840,3 @@ This project demonstrates core capabilities of **modern AI systems**:
 These patterns are commonly used in **production AI platforms**.
 
 ```
-
----
-
-If you'd like, I can also show you **one more powerful upgrade** that makes this repo look **very impressive to recruiters**:
-
-- **LangGraph architecture diagram (visual)**
-- **LangSmith trace screenshot layout**
-- **cost / latency charts**
-- **evaluation experiment workflow**
-
-This makes the project look like a **real production AI platform instead of a demo**.
-```
-
